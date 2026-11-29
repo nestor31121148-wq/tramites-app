@@ -1,0 +1,238 @@
+{
+  "tramites": [
+    {
+      "id": "pasaporte-ordinario",
+      "titulo": "Emisión o Renovación de Pasaporte",
+      "institucion": "Servicio de Identificación y Migración",
+      "categoria": "Identidad",
+      "version": "v1.0",
+      "ficha": {
+        "tiempo_respuesta": "15 días hábiles",
+        "costo": "120 USD (o equivalente oficial)",
+        "vigencia": "10 años (mayores) / 5 años (menores)",
+        "canal": "En línea (cita) + Presencial (captura)",
+        "oficinas": "Sedes centrales y oficinas regionales autorizadas"
+      },
+      "preguntas": [
+        {
+          "id": "modalidad",
+          "texto": "¿Es primera vez o renovación?",
+          "opciones": [
+            "primera_vez",
+            "renovacion"
+          ]
+        },
+        {
+          "id": "edad",
+          "texto": "¿El solicitante es mayor o menor de edad?",
+          "opciones": [
+            "mayor",
+            "menor"
+          ]
+        },
+        {
+          "id": "apoderado",
+          "texto": "¿Realiza el trámite mediante apoderado o representante legal?",
+          "opciones": [
+            "no",
+            "si"
+          ]
+        }
+      ],
+      "requisitos": [
+        {
+          "id": "req-id",
+          "nombre": "Documento de identidad vigente",
+          "interop_key": "identidad",
+          "condicion": []
+        },
+        {
+          "id": "req-pas-ant",
+          "nombre": "Pasaporte anterior (físico o reporte)",
+          "interop_key": null,
+          "condicion": {
+            "modalidad": "renovacion"
+          }
+        },
+        {
+          "id": "req-partida",
+          "nombre": "Acta de nacimiento certificada",
+          "interop_key": null,
+          "condicion": {
+            "edad": "menor"
+          }
+        },
+        {
+          "id": "req-poder",
+          "nombre": "Poder notariado o autorización legal",
+          "interop_key": null,
+          "condicion": {
+            "apoderado": "si"
+          }
+        }
+      ]
+    },
+    {
+      "id": "constancia-residencia",
+      "titulo": "Constancia de Residencia y Vivienda",
+      "institucion": "Registro Civil y Vivienda",
+      "categoria": "Vivienda",
+      "version": "v1.0",
+      "ficha": {
+        "tiempo_respuesta": "3 días hábiles",
+        "costo": "Gratuito",
+        "vigencia": "90 días calendario",
+        "canal": "En línea / Taquilla municipal",
+        "oficinas": "Registros civiles y oficinas de atención al ciudadano"
+      },
+      "preguntas": [
+        {
+          "id": "tenencia",
+          "texto": "¿Cuál es su condición de vivienda actual?",
+          "opciones": [
+            "propietario",
+            "arrendatario",
+            "familiar"
+          ]
+        }
+      ],
+      "requisitos": [
+        {
+          "id": "req-id2",
+          "nombre": "Documento de identidad",
+          "interop_key": "identidad",
+          "condicion": []
+        },
+        {
+          "id": "req-res",
+          "nombre": "Soporte de dirección / residencia",
+          "interop_key": "residencia",
+          "condicion": []
+        },
+        {
+          "id": "req-contrato",
+          "nombre": "Contrato de arrendamiento vigente",
+          "interop_key": null,
+          "condicion": {
+            "tenencia": "arrendatario"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cedula-identidad-demo",
+      "titulo": "Emisión de Cédula de Identidad (DEMO)",
+      "institucion": "Servicio Nacional de Identificación (SIMULADO)",
+      "categoria": "Identidad",
+      "version": "v1.0",
+      "ficha": {
+        "tiempo_respuesta": "5 días hábiles (simulado)",
+        "costo": "Gratuito (simulado)",
+        "vigencia": "10 años (simulado)",
+        "canal": "En línea / Taquilla municipal (simulado)",
+        "oficinas": "Oficina ficticia Central"
+      },
+      "preguntas": [
+        {
+          "id": "tipo",
+          "texto": "¿Primera emisión o renovación? (DEMO)",
+          "opciones": [
+            "primera",
+            "renovacion"
+          ]
+        }
+      ],
+      "requisitos": [
+        {
+          "id": "req-ced-id-demo",
+          "nombre": "Documento de identidad anterior (ficticio)",
+          "interop_key": "identidad",
+          "condicion": {}
+        },
+        {
+          "id": "req-ced-partida-demo",
+          "nombre": "Acta de nacimiento certificada (ficticia)",
+          "interop_key": null,
+          "condicion": {
+            "tipo": "primera"
+          }
+        }
+      ]
+    },
+    {
+      "id": "permiso-circulacion-demo",
+      "titulo": "Permiso de Circulación (DEMO)",
+      "institucion": "Dirección de Tránsito Municipal (SIMULADA)",
+      "categoria": "General",
+      "version": "v1.0",
+      "ficha": {
+        "tiempo_respuesta": "2 días hábiles (simulado)",
+        "costo": "20 USD (simulado)",
+        "vigencia": "12 meses (simulado)",
+        "canal": "En línea (simulado)",
+        "oficinas": "Oficina ficticia de Tránsito"
+      },
+      "preguntas": [
+        {
+          "id": "vehiculo",
+          "texto": "¿El vehículo es propio o de un tercero? (DEMO)",
+          "opciones": [
+            "propio",
+            "tercero"
+          ]
+        }
+      ],
+      "requisitos": [
+        {
+          "id": "req-perm-id-demo",
+          "nombre": "Documento de identidad (ficticio)",
+          "interop_key": "identidad",
+          "condicion": {}
+        },
+        {
+          "id": "req-perm-res-demo",
+          "nombre": "Constancia de residencia (ficticia)",
+          "interop_key": "residencia",
+          "condicion": {}
+        },
+        {
+          "id": "req-perm-auto-demo",
+          "nombre": "Autorización del propietario (ficticia)",
+          "interop_key": null,
+          "condicion": {
+            "vehiculo": "tercero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "registro-nacimiento-demo",
+      "titulo": "Registro de Nacimiento (DEMO)",
+      "institucion": "Registro Civil Municipal (SIMULADO)",
+      "categoria": "Identidad",
+      "version": "v1.0",
+      "ficha": {
+        "tiempo_respuesta": "7 días hábiles (simulado)",
+        "costo": "Gratuito (simulado)",
+        "vigencia": "Permanente (simulado)",
+        "canal": "Taquilla municipal (simulada)",
+        "oficinas": "Registro Civil ficticio"
+      },
+      "preguntas": [],
+      "requisitos": [
+        {
+          "id": "req-nac-id-demo",
+          "nombre": "Documento de identidad del solicitante (ficticio)",
+          "interop_key": "identidad",
+          "condicion": {}
+        },
+        {
+          "id": "req-nac-cert-demo",
+          "nombre": "Certificado médico de nacimiento (ficticio)",
+          "interop_key": null,
+          "condicion": {}
+        }
+      ]
+    }
+  ]
+}

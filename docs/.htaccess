@@ -1,0 +1,8 @@
+# El informe de simulación es de uso interno: se consulta desde api/simulacion.php con sesión admin.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

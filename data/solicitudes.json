@@ -1,0 +1,247 @@
+[
+    {
+        "folio": "PRE-MWZS82XU",
+        "fecha": "2026-11-28T02:19:27+00:00",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "V-87654321",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Validado por Estado",
+                "origen": "Estado"
+            }
+        ],
+        "soporte": "Captura de pantalla (1).png",
+        "resumen": "Folio: PRE-MWZS82XU | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-87654321 | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: Captura de pantalla (1).png | Documentos solicitados: | 1. Documento de identidad vigente — Validado por Estado",
+        "qr_url": "http:\/\/192.168.131.194:8000\/public\/verificar.php?folio=PRE-MWZS82XU",
+        "estado_admin": "Registrada",
+        "nota_admin": "",
+        "actividades": [
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T03:18:23+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "descargar_comprobante_qr",
+                "etiqueta": "Comprobante PDF descargado desde el celular",
+                "fecha": "2026-11-28T03:18:23+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T16:42:42+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T16:42:49+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T16:48:28+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-29T02:22:42+00:00",
+                "dispositivo": "escritorio"
+            }
+        ],
+        "ultima_actividad": {
+            "accion": "escanear_qr",
+            "etiqueta": "QR escaneado desde el celular",
+            "fecha": "2026-11-29T02:22:42+00:00",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "folio": "PRE-MWZT05LE",
+        "fecha": "2026-11-28T02:41:17+00:00",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "V-87654321",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Validado por Estado",
+                "origen": "Estado"
+            }
+        ],
+        "soporte": "Captura de pantalla (1).png",
+        "resumen": "Folio: PRE-MWZT05LE | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-87654321 | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: Captura de pantalla (1).png | Documentos solicitados: | 1. Documento de identidad vigente — Validado por Estado",
+        "qr_url": "http:\/\/192.168.131.194:8000\/public\/verificar.php?folio=PRE-MWZT05LE",
+        "estado_admin": "Registrada",
+        "nota_admin": ""
+    },
+    {
+        "folio": "PRE-MWZTZ9GL",
+        "fecha": "2026-11-28T03:08:35+00:00",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "V-87654321",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Validado por Estado",
+                "origen": "Estado"
+            }
+        ],
+        "soporte": "Captura de pantalla (1).png",
+        "resumen": "Folio: PRE-MWZTZ9GL | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-87654321 | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: Captura de pantalla (1).png | Documentos solicitados: | 1. Documento de identidad vigente — Validado por Estado",
+        "qr_url": "http:\/\/192.168.131.194:8000\/public\/verificar.php?folio=PRE-MWZTZ9GL",
+        "estado_admin": "Registrada",
+        "nota_admin": ""
+    },
+    {
+        "folio": "PRE-MWZXKLTF",
+        "fecha": "2026-11-28T04:49:09+00:00",
+        "usuario_id": "USR-E9085BCAAA84",
+        "registro_usuario": "Usuario registrado",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "V-123456789",
+        "nombre_ciudadano": "ana perez",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Aportado por ciudadano",
+                "origen": "Ciudadano"
+            }
+        ],
+        "soporte": "No adjuntado",
+        "resumen": "Folio: PRE-MWZXKLTF | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-123456789 | Ciudadano: ana perez | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: No adjuntado | Documentos solicitados: | 1. Documento de identidad vigente — Aportado por ciudadano",
+        "qr_url": "http:\/\/192.168.131.194:8000\/public\/verificar.php?folio=PRE-MWZXKLTF",
+        "estado_admin": "Registrada",
+        "nota_admin": "",
+        "actividades": [
+            {
+                "accion": "generar_comprobante",
+                "etiqueta": "Comprobante generado",
+                "fecha": "2026-11-28T04:49:09+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T04:49:22+00:00",
+                "dispositivo": "celular"
+            }
+        ],
+        "ultima_actividad": {
+            "accion": "escanear_qr",
+            "etiqueta": "QR escaneado desde el celular",
+            "fecha": "2026-11-28T04:49:22+00:00",
+            "dispositivo": "celular"
+        }
+    },
+    {
+        "folio": "PRE-MX0MTORQ",
+        "fecha": "2026-11-28T16:36:04+00:00",
+        "usuario_id": "",
+        "registro_usuario": "Consulta pública",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "No indicado",
+        "nombre_ciudadano": "Ciudadano en consulta",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Aportado por ciudadano",
+                "origen": "Ciudadano"
+            }
+        ],
+        "soporte": "No adjuntado",
+        "resumen": "Folio: PRE-MX0MTORQ | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: No indicado | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: No adjuntado | Documentos solicitados: | 1. Documento de identidad vigente — Aportado por ciudadano",
+        "qr_url": "http:\/\/192.168.68.112:8000\/public\/verificar.php?folio=PRE-MX0MTORQ",
+        "estado_admin": "Registrada",
+        "nota_admin": "",
+        "actividades": [
+            {
+                "accion": "generar_comprobante",
+                "etiqueta": "Comprobante generado",
+                "fecha": "2026-11-28T16:36:04+00:00",
+                "dispositivo": "escritorio"
+            }
+        ],
+        "ultima_actividad": {
+            "accion": "generar_comprobante",
+            "etiqueta": "Comprobante generado",
+            "fecha": "2026-11-28T16:36:04+00:00",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "folio": "PRE-MX0O8CQP",
+        "fecha": "2026-11-28T17:15:28+00:00",
+        "usuario_id": "USR-DEMO0001",
+        "registro_usuario": "Usuario registrado",
+        "tramite": {
+            "id": "pasaporte-ordinario",
+            "titulo": "Emisión o Renovación de Pasaporte",
+            "version": "v1.0"
+        },
+        "doc_id": "V-12345678",
+        "nombre_ciudadano": "Ana Perez (DEMO)",
+        "requisitos": [
+            {
+                "nombre": "Documento de identidad vigente",
+                "estado": "Aportado por ciudadano",
+                "origen": "Ciudadano"
+            }
+        ],
+        "soporte": "No adjuntado",
+        "resumen": "Folio: PRE-MX0O8CQP | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-12345678 | Ciudadano: Ana Perez (DEMO) | Requisitos listos\/validados: 1 de 1 | Pendientes por aportar: Ninguno | Soporte adjunto: No adjuntado | Documentos solicitados: | 1. Documento de identidad vigente — Aportado por ciudadano",
+        "qr_url": "http:\/\/192.168.68.112:8000\/public\/verificar.php?folio=PRE-MX0O8CQP",
+        "estado_admin": "Registrada",
+        "nota_admin": "",
+        "actividades": [
+            {
+                "accion": "generar_comprobante",
+                "etiqueta": "Comprobante generado",
+                "fecha": "2026-11-28T17:15:28+00:00",
+                "dispositivo": "escritorio"
+            },
+            {
+                "accion": "escanear_qr",
+                "etiqueta": "QR escaneado desde el celular",
+                "fecha": "2026-11-28T17:16:15+00:00",
+                "dispositivo": "celular"
+            },
+            {
+                "accion": "descargar_comprobante_qr",
+                "etiqueta": "Comprobante PDF descargado desde el celular",
+                "fecha": "2026-11-28T17:16:30+00:00",
+                "dispositivo": "celular"
+            }
+        ],
+        "ultima_actividad": {
+            "accion": "descargar_comprobante_qr",
+            "etiqueta": "Comprobante PDF descargado desde el celular",
+            "fecha": "2026-11-28T17:16:30+00:00",
+            "dispositivo": "celular"
+        }
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": "USR-DEMO0001",
+        "usuario": "ciudadano.demo",
+        "nombre": "Ana Perez (DEMO)",
+        "doc_id": "V-12345678",
+        "email": "ciudadano.demo@example.com",
+        "password_hash": "$2y$12$\/\/qY29d1vtXZyE69Q86sXudibzGmVBqsF1tA3UaZ3fbuNGk5O8g.K",
+        "activo": true,
+        "fecha": "2026-11-28T00:00:00+00:00",
+        "ultimo_acceso": "2026-11-28T16:43:36+00:00",
+        "demo": true
+    },
+    {
+        "id": "USR-E9085BCAAA84",
+        "usuario": "ana",
+        "nombre": "ana perez",
+        "doc_id": "V-123456789",
+        "email": "nestor31121148@gmail.com",
+        "password_hash": "$2y$12$isnJHHxrLI.ni6Cp7bCXWOZEu6UQCsYnFQwbBmu8wvBGc6YpE3.tC",
+        "activo": true,
+        "fecha": "2026-11-28T04:41:52+00:00",
+        "ultimo_acceso": "",
+        "demo": false
+    },
+    {
+        "id": "USR-2AAED630AD54",
+        "usuario": "julio",
+        "nombre": "Julio perez",
+        "doc_id": "V-17951313",
+        "email": "nestor.canal@gmail.com",
+        "password_hash": "$2y$12$yMlknKKr4\/U64BHWggHVcOG6m3TpmId4JuxtHpNNg4os6imH5pp7u",
+        "activo": true,
+        "fecha": "2026-11-28T04:51:05+00:00",
+        "ultimo_acceso": "",
+        "demo": false
+    }
+]

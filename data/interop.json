@@ -1,0 +1,67 @@
+{
+  "_aviso": "DATOS FICTICIOS PARA SIMULACIÓN. No son personas ni documentos reales.",
+  "V-12345678": {
+    "ciudadano": "Ana Pérez (FICTICIA)",
+    "verificados": {
+      "identidad": {
+        "ente": "Servicio Nacional de Identificación (SIMULADO)",
+        "codigo_validacion": "ID-994821",
+        "mensaje": "Identidad verificada (simulación) — No requiere consignar copia física"
+      },
+      "residencia": {
+        "ente": "Registro Civil y Catastro (SIMULADO)",
+        "codigo_validacion": "RES-44120",
+        "mensaje": "Constancia de residencia vigente (simulación)"
+      }
+    }
+  },
+  "V-87654321": {
+    "ciudadano": "Carlos Mendoza (FICTICIO)",
+    "verificados": {
+      "identidad": {
+        "ente": "Servicio Nacional de Identificación (SIMULADO)",
+        "codigo_validacion": "ID-771029",
+        "mensaje": "Identidad verificada (simulación) — No requiere consignar copia física"
+      }
+    }
+  },
+  "V-11223344": {
+    "ciudadano": "María Rojas (FICTICIA)",
+    "verificados": {
+      "identidad": {
+        "ente": "Servicio Nacional de Identificación (SIMULADO)",
+        "codigo_validacion": "ID-112233",
+        "mensaje": "Identidad verificada (simulación)"
+      },
+      "residencia": {
+        "ente": "Registro Civil y Catastro (SIMULADO)",
+        "codigo_validacion": "RES-77881",
+        "mensaje": "Constancia de residencia vigente (simulación)"
+      }
+    }
+  },
+  "V-55667788": {
+    "ciudadano": "José González (FICTICIO)",
+    "verificados": {
+      "identidad": {
+        "ente": "Servicio Nacional de Identificación (SIMULADO)",
+        "codigo_validacion": "ID-556677",
+        "mensaje": "Identidad verificada (simulación)"
+      }
+    }
+  },
+  "V-99887766": {
+    "ciudadano": "Lucía Fernández (FICTICIA)",
+    "verificados": {
+      "residencia": {
+        "ente": "Registro Civil y Catastro (SIMULADO)",
+        "codigo_validacion": "RES-998877",
+        "mensaje": "Constancia de residencia vigente (simulación)"
+      }
+    }
+  },
+  "V-44556677": {
+    "ciudadano": "Andrés López (FICTICIO)",
+    "verificados": {}
+  }
+}

@@ -1,0 +1,1916 @@
+[
+    {
+        "id": "9c6a0ffb68388b62",
+        "fecha": "2026-11-28T01:33:53+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "7af1e30acaea",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "01489e7757e470b5",
+        "fecha": "2026-11-28T01:34:12+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "862a64c525bc",
+        "accion": "inicio_sesion",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "cf1db081350e6abb",
+        "fecha": "2026-11-28T01:35:58+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1baee63186dc",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "9eca90d6a3b18d1b",
+        "fecha": "2026-11-28T01:35:58+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "b82ae20b5920",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "536eab3a073b04cc",
+        "fecha": "2026-11-28T01:35:58+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "c79e6b6925c2",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "166772e5b624c2a3",
+        "fecha": "2026-11-28T01:35:58+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "b03ebbe149fe",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "115e4b9b99f7d432",
+        "fecha": "2026-11-28T01:35:58+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "7f6a56cfd61b",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "4f37bfa6bf86d12b",
+        "fecha": "2026-11-28T01:36:07+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "51c27143ac87",
+        "accion": "inicio_sesion",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "871e50796b31990f",
+        "fecha": "2026-11-28T01:47:29+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "e55e41aaa719",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "dcab633cfccd6b30",
+        "fecha": "2026-11-28T01:48:06+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "e55e41aaa719",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "55572ca4d1012bc8",
+        "fecha": "2026-11-28T01:48:06+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "e55e41aaa719",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "validados": "2"
+        }
+    },
+    {
+        "id": "0400f3489c044b14",
+        "fecha": "2026-11-28T01:48:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "e55e41aaa719",
+        "accion": "cargar_soporte",
+        "detalles": {
+            "tipo": "image\/png",
+            "tamano_kb": "1330"
+        }
+    },
+    {
+        "id": "2aa14278af1d91cf",
+        "fecha": "2026-11-28T01:52:52+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "a0142c8d1a9b",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "bb8a5c14e843904a",
+        "fecha": "2026-11-28T01:52:53+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "68ff9264a957",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "0abb0d122ef5c4f5",
+        "fecha": "2026-11-28T01:52:53+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "ee5fcec64181",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "24001b85df022692",
+        "fecha": "2026-11-28T01:52:53+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "cfe6c7c83f65",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "1ea818442ca1d123",
+        "fecha": "2026-11-28T01:52:53+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "6231b5abe62b",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "2cb16afa83955ea3",
+        "fecha": "2026-11-28T01:53:11+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "37fbab078e4d",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "3a5d01818fad0c86",
+        "fecha": "2026-11-28T01:55:13+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "37fbab078e4d",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "dfa550edef4a9437",
+        "fecha": "2026-11-28T02:18:51+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "8aeaa93f1898591d",
+        "fecha": "2026-11-28T02:19:09+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "datos_validados": 1
+        }
+    },
+    {
+        "id": "2ce2b46b23c39871",
+        "fecha": "2026-11-28T02:19:09+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "validados": "1"
+        }
+    },
+    {
+        "id": "48dd118832a55531",
+        "fecha": "2026-11-28T02:19:24+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "cargar_soporte",
+        "detalles": {
+            "tipo": "image\/png",
+            "tamano_kb": "450"
+        }
+    },
+    {
+        "id": "07112e0124af0576",
+        "fecha": "2026-11-28T02:19:27+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1
+        }
+    },
+    {
+        "id": "2858b2887fe9d4d2",
+        "fecha": "2026-11-28T02:19:27+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "08c8eccf76bcd9f4",
+        "fecha": "2026-11-28T02:28:34+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "0250648a4c05628d",
+        "fecha": "2026-11-28T02:28:34+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "13701479a7421c6b",
+        "fecha": "2026-11-28T02:29:02+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2d611c6404bc",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "4833c5ab8b2b601f",
+        "fecha": "2026-11-28T02:29:03+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "13fd1397a483",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "2737f32525a57820",
+        "fecha": "2026-11-28T02:29:03+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "8294fd2410bf",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "91bac8a2d0e7234e",
+        "fecha": "2026-11-28T02:29:03+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "630e430af524",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "6505b65328c5f6ba",
+        "fecha": "2026-11-28T02:29:03+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "63a8ea991dc8",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "bec0bc2cc05e0705",
+        "fecha": "2026-11-28T02:32:56+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "7f809f6dd8333f46",
+        "fecha": "2026-11-28T02:38:34+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "de79458d89e0",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "bd1459b2a4bd01da",
+        "fecha": "2026-11-28T02:38:34+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "f9ad14ff208f",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "22a7223034925c22",
+        "fecha": "2026-11-28T02:38:34+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "ce72ba89fc08",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "3bb39420be8872bf",
+        "fecha": "2026-11-28T02:38:34+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "57cdbde12031",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "0a6b69e86b2e29b4",
+        "fecha": "2026-11-28T02:38:34+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "1f29f5682c0c",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "11c0b8be6aef7043",
+        "fecha": "2026-11-28T02:41:02+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "472b6e93bb971026",
+        "fecha": "2026-11-28T02:41:08+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "datos_validados": 1
+        }
+    },
+    {
+        "id": "a48b2949ca1f93d1",
+        "fecha": "2026-11-28T02:41:08+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "validados": "1"
+        }
+    },
+    {
+        "id": "2e0258c11708f2ae",
+        "fecha": "2026-11-28T02:41:14+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "cargar_soporte",
+        "detalles": {
+            "tipo": "image\/png",
+            "tamano_kb": "450"
+        }
+    },
+    {
+        "id": "8f2135ae77654712",
+        "fecha": "2026-11-28T02:41:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MWZT05LE",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1
+        }
+    },
+    {
+        "id": "2ff3a609f6c6db6f",
+        "fecha": "2026-11-28T02:41:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MWZT05LE",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "8f0caba7cdfbe5cc",
+        "fecha": "2026-11-28T03:06:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "03470d3e7c3c7c2c",
+        "fecha": "2026-11-28T03:06:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "fe4a214a58706bf8",
+        "fecha": "2026-11-28T03:07:07+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "0964edb05401",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "31d26602ba15220b",
+        "fecha": "2026-11-28T03:07:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "67f523e99b7e",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "ab2feb5484c2781c",
+        "fecha": "2026-11-28T03:07:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "23c99a38c3c9",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "855d153cd76dc28b",
+        "fecha": "2026-11-28T03:07:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "85497e2a1cd0",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "9ebac8c09213eac9",
+        "fecha": "2026-11-28T03:07:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "fe127d6c5a2e",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "2f9d8da74432d122",
+        "fecha": "2026-11-28T03:08:07+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "5cc3542960c7bbb9",
+        "fecha": "2026-11-28T03:08:25+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "datos_validados": 1
+        }
+    },
+    {
+        "id": "d79f85c7a292fa62",
+        "fecha": "2026-11-28T03:08:25+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "validados": "1"
+        }
+    },
+    {
+        "id": "7a91c68aa06f3ff8",
+        "fecha": "2026-11-28T03:08:33+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "cargar_soporte",
+        "detalles": {
+            "tipo": "image\/png",
+            "tamano_kb": "450"
+        }
+    },
+    {
+        "id": "5618f0ca7c9fe6f1",
+        "fecha": "2026-11-28T03:08:35+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MWZTZ9GL",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1
+        }
+    },
+    {
+        "id": "9bec3e05306cf5d2",
+        "fecha": "2026-11-28T03:08:35+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MWZTZ9GL",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "7a1b5710e4519d40",
+        "fecha": "2026-11-28T03:18:11+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "5d29909a0975",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "40cdf245dc29deb5",
+        "fecha": "2026-11-28T03:18:11+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "cc498ca29fdf",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "0cfb1ebda87eaf17",
+        "fecha": "2026-11-28T03:18:11+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "786e14be1c6f",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "c985c163059a329d",
+        "fecha": "2026-11-28T03:18:11+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "dc8e59c7f2f3",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "69613663ec345543",
+        "fecha": "2026-11-28T03:18:11+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "b958196596cd",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "3af3282f8eb57c3f",
+        "fecha": "2026-11-28T03:18:23+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "fcb2e6f28a7ebba0",
+        "fecha": "2026-11-28T03:18:23+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "descargar_comprobante_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "83bf16572643b8cb",
+        "fecha": "2026-11-28T03:19:00+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "759e31c0e85c",
+        "accion": "inicio_sesion",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "617253690a4b34e0",
+        "fecha": "2026-11-28T03:19:01+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "759e31c0e85c",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "f062fdac8846eaff",
+        "fecha": "2026-11-28T03:19:31+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "e84fbff7ce286ff8",
+        "fecha": "2026-11-28T03:19:31+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2108f8a2275e",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "616bd93b85781c3b",
+        "fecha": "2026-11-28T03:19:50+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7edea6bc560f",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "69287f1ae20eaf07",
+        "fecha": "2026-11-28T03:19:50+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "084ec7c46bd4",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "3d2caeeb95b21e15",
+        "fecha": "2026-11-28T03:19:50+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "42e9300e2c0e",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "bf2a1cd605766846",
+        "fecha": "2026-11-28T03:19:50+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "1f9cd9b47e7b",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "28d07333e9d2c40c",
+        "fecha": "2026-11-28T03:19:50+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "128b4d35bad6",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "a0499976bd9adef7",
+        "fecha": "2026-11-28T03:20:23+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "a08bd630a6a51f4e",
+        "fecha": "2026-11-28T03:20:38+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***678",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "969718396e282a28",
+        "fecha": "2026-11-28T03:20:38+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***678",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "68cb7904b1b8c9ef",
+        "fecha": "2026-11-28T03:20:39+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***678",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "89f56ae83854822a",
+        "fecha": "2026-11-28T03:20:39+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***678",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "b8c255b821030466",
+        "fecha": "2026-11-28T03:20:43+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "eff79a5669a51b5e",
+        "fecha": "2026-11-28T03:20:43+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "4f922f41ee33e960",
+        "fecha": "2026-11-28T03:20:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "5687a63e857b66a8",
+        "fecha": "2026-11-28T03:20:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "v-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "62d2dead1b8c067d",
+        "fecha": "2026-11-28T03:20:58+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "datos_validados": 1
+        }
+    },
+    {
+        "id": "54c16ff64f0964ed",
+        "fecha": "2026-11-28T03:20:58+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***321",
+            "validados": "1"
+        }
+    },
+    {
+        "id": "d8816b655b2a0f52",
+        "fecha": "2026-11-28T03:21:03+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "7665d162cd25",
+        "accion": "cargar_soporte",
+        "detalles": {
+            "tipo": "image\/png",
+            "tamano_kb": "450"
+        }
+    },
+    {
+        "id": "e5720d765790fe26",
+        "fecha": "2026-11-28T03:24:01+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "7665d162cd25",
+        "accion": "inicio_sesion_fallido",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "21ec8e90015d5df3",
+        "fecha": "2026-11-28T03:24:40+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "inicio_sesion",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "709c2425a6784953",
+        "fecha": "2026-11-28T03:24:41+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "1a62c6e3b55d604f",
+        "fecha": "2026-11-28T03:25:07+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "ff273c23b0f56911",
+        "fecha": "2026-11-28T03:25:22+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "c075f87cfe201ae9",
+        "fecha": "2026-11-28T03:35:06+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "8fd807c185ea",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "fa99bb3e679f8ee0",
+        "fecha": "2026-11-28T03:35:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "300e8bbecb33",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "982b3d05dcf54f22",
+        "fecha": "2026-11-28T03:35:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "4ebd0196f0e1",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "3d879d0fdd7cad99",
+        "fecha": "2026-11-28T03:35:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "c03809f5be7a",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "b6bf7d8a8025e586",
+        "fecha": "2026-11-28T03:35:07+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "335ec34240f3",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "3c353544ba99bdf8",
+        "fecha": "2026-11-28T03:35:19+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2388fd1ff3e2",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "a5492256c65319fb",
+        "fecha": "2026-11-28T03:35:20+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "ade8b981c378",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "b507539bbd37ef25",
+        "fecha": "2026-11-28T03:35:20+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "cc96ee106f13",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "daf5fc05d6c5cb20",
+        "fecha": "2026-11-28T03:35:20+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "d665ebaa8337",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "27c6370c5d59a3e7",
+        "fecha": "2026-11-28T03:35:20+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "d2822ba9da2d",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "d9d09e2364ad0ac0",
+        "fecha": "2026-11-28T03:35:39+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "cad8788e3056",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***678",
+            "datos_validados": 2
+        }
+    },
+    {
+        "id": "c09870312338e358",
+        "fecha": "2026-11-28T03:35:40+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "ea7bc1d0eb0b",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/auditoria.php"
+        }
+    },
+    {
+        "id": "96610fb76e73dcef",
+        "fecha": "2026-11-28T03:35:40+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "6f9d0805af5c",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/simulacion.php"
+        }
+    },
+    {
+        "id": "9557c45cc3db0895",
+        "fecha": "2026-11-28T03:35:40+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "2e71e7fc7434",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/solicitudes.php"
+        }
+    },
+    {
+        "id": "c9c706fd7194c56f",
+        "fecha": "2026-11-28T03:35:40+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "a0349a0d334d",
+        "accion": "acceso_denegado",
+        "detalles": {
+            "ruta": "\/api\/reportes.php"
+        }
+    },
+    {
+        "id": "d1710a8f15ab282e",
+        "fecha": "2026-11-28T03:36:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "759e31c0e85c",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "dd68306ce3bd9728",
+        "fecha": "2026-11-28T03:36:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "759e31c0e85c",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "9e745585e0e27b30",
+        "fecha": "2026-11-28T03:36:10+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "759e31c0e85c",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "a6d81248a3fac426",
+        "fecha": "2026-11-28T03:41:54+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "3bd27f9b5b0536cc",
+        "fecha": "2026-11-28T03:41:55+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "64e4d0999d755389",
+        "fecha": "2026-11-28T03:42:20+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "dbebee9623816e97",
+        "fecha": "2026-11-28T03:42:52+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "fd8b0b85b38b4ccf",
+        "fecha": "2026-11-28T03:42:52+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "98c3b7cbce53",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "b5f34f33e332dc0f",
+        "fecha": "2026-11-28T04:41:52+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "usuario_registrado",
+        "detalles": {
+            "usuario": "ana",
+            "doc_id": "V-***789"
+        }
+    },
+    {
+        "id": "eebdd0c9587fb957",
+        "fecha": "2026-11-28T04:48:12+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "4fedb3f2b949d74d",
+        "fecha": "2026-11-28T04:48:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "7d6d1d7f0aed9c12",
+        "fecha": "2026-11-28T04:48:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "c0350edb200650fe",
+        "fecha": "2026-11-28T04:48:26+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***148",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "3a305ef49f47b5c3",
+        "fecha": "2026-11-28T04:48:26+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***148",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "afd1b3ab86d6b234",
+        "fecha": "2026-11-28T04:48:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***148",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "3bc717b1e3b7189d",
+        "fecha": "2026-11-28T04:48:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***148",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "fd7d649db21a9cd4",
+        "fecha": "2026-11-28T04:48:43+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "7c82fdbf3d99e0a4",
+        "fecha": "2026-11-28T04:48:43+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "1250f7c9308877c2",
+        "fecha": "2026-11-28T04:48:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "726d84a13281ae3e",
+        "fecha": "2026-11-28T04:48:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "735aa3cef903e368",
+        "fecha": "2026-11-28T04:48:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "f5aac22aec812529",
+        "fecha": "2026-11-28T04:48:44+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***789",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "f43ec027d59c28bf",
+        "fecha": "2026-11-28T04:49:01+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "5d6e26cc8c6aa966",
+        "fecha": "2026-11-28T04:49:09+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MWZXKLTF",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1,
+            "usuario": "registrado"
+        }
+    },
+    {
+        "id": "8e0618f0b8d060a3",
+        "fecha": "2026-11-28T04:49:09+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MWZXKLTF",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "8589f68877a514e3",
+        "fecha": "2026-11-28T04:49:09+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1f9f7e412256",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MWZXKLTF",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "c5be1fb12055d10e",
+        "fecha": "2026-11-28T04:49:22+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "74dbb2439144",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZXKLTF",
+            "dispositivo": "celular"
+        }
+    },
+    {
+        "id": "678221dc08359cf5",
+        "fecha": "2026-11-28T04:50:00+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "74dbb2439144",
+        "accion": "inicio_sesion_ciudadano_fallido",
+        "detalles": {
+            "usuario": "ana"
+        }
+    },
+    {
+        "id": "e3c76ba84f4d316e",
+        "fecha": "2026-11-28T04:50:24+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "74dbb2439144",
+        "accion": "inicio_sesion_ciudadano_fallido",
+        "detalles": {
+            "usuario": "ana"
+        }
+    },
+    {
+        "id": "2655857d0ccdbfcd",
+        "fecha": "2026-11-28T04:50:25+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "74dbb2439144",
+        "accion": "inicio_sesion_ciudadano_fallido",
+        "detalles": {
+            "usuario": "ana"
+        }
+    },
+    {
+        "id": "0babc3b0768bd3af",
+        "fecha": "2026-11-28T04:51:05+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1e0ab54afd19",
+        "accion": "usuario_registrado",
+        "detalles": {
+            "usuario": "julio",
+            "doc_id": "V-***313"
+        }
+    },
+    {
+        "id": "f841466b49ded9e4",
+        "fecha": "2026-11-28T04:51:17+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1e0ab54afd19",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "525a6132f602978f",
+        "fecha": "2026-11-28T04:51:27+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1e0ab54afd19",
+        "accion": "consulta_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***313",
+            "datos_validados": 0
+        }
+    },
+    {
+        "id": "f6364d86f426c2cc",
+        "fecha": "2026-11-28T04:51:27+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1e0ab54afd19",
+        "accion": "consultar_interoperabilidad",
+        "detalles": {
+            "doc_id": "V-***313",
+            "validados": "0"
+        }
+    },
+    {
+        "id": "5f0af07a3c30d68c",
+        "fecha": "2026-11-28T04:51:30+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "1e0ab54afd19",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "8448ddb41c5a71d0",
+        "fecha": "2026-11-28T05:00:56+00:00",
+        "tipo": "sistema",
+        "actor": "sistema",
+        "sesion": "620f52b13d64",
+        "accion": "inicio_sesion_fallido",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "142432b62976d7ec",
+        "fecha": "2026-11-28T05:02:23+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "d8211f25b4d2",
+        "accion": "inicio_sesion",
+        "detalles": {
+            "usuario": "admin"
+        }
+    },
+    {
+        "id": "6a03e82d4f3908ed",
+        "fecha": "2026-11-28T05:02:23+00:00",
+        "tipo": "administrador",
+        "actor": "admin",
+        "sesion": "d8211f25b4d2",
+        "accion": "consulta_simulacion",
+        "detalles": {
+            "casos": 6
+        }
+    },
+    {
+        "id": "84d23cb8b566c132",
+        "fecha": "2026-11-28T16:35:50+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "496c86d47b7e1045",
+        "fecha": "2026-11-28T16:36:03+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "77ccab2283c1c967",
+        "fecha": "2026-11-28T16:36:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MX0MTORQ",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1,
+            "usuario": "publico"
+        }
+    },
+    {
+        "id": "4f852439a8e70dae",
+        "fecha": "2026-11-28T16:36:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MX0MTORQ",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "6333feefd500e0fd",
+        "fecha": "2026-11-28T16:36:04+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MX0MTORQ",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "fb7960f4b14c0416",
+        "fecha": "2026-11-28T16:38:15+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "49a60342eefd0540",
+        "fecha": "2026-11-28T16:42:42+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "9864b4fc01b033db",
+        "fecha": "2026-11-28T16:42:49+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "2de597e3ef72",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "2bdbfe2838e2f504",
+        "fecha": "2026-11-28T16:43:36+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "inicio_sesion_ciudadano",
+        "detalles": {
+            "usuario": "ciudadano.demo"
+        }
+    },
+    {
+        "id": "cfed51c07114331e",
+        "fecha": "2026-11-28T16:44:37+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "constancia-residencia",
+            "categoria": "Vivienda"
+        }
+    },
+    {
+        "id": "ed0d78f7e020391a",
+        "fecha": "2026-11-28T16:44:41+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "ca679de2c3fdcf7b",
+        "fecha": "2026-11-28T16:48:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "82f10f772ceddd44",
+        "fecha": "2026-11-28T17:15:21+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "pasaporte-ordinario",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "b67ffeb90dc91dcc",
+        "fecha": "2026-11-28T17:15:26+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "marcar_requisito",
+        "detalles": {
+            "requisito_id": "req-id",
+            "estado": "aportado"
+        }
+    },
+    {
+        "id": "ebe28678ef199f95",
+        "fecha": "2026-11-28T17:15:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "genero_solicitud",
+        "detalles": {
+            "folio": "PRE-MX0O8CQP",
+            "tramite": "Emisión o Renovación de Pasaporte",
+            "documentos": 1,
+            "usuario": "registrado"
+        }
+    },
+    {
+        "id": "234ce3b1b45d1086",
+        "fecha": "2026-11-28T17:15:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MX0O8CQP",
+            "tramite_id": "pasaporte-ordinario"
+        }
+    },
+    {
+        "id": "40c10e0d091f264a",
+        "fecha": "2026-11-28T17:15:28+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "generar_comprobante",
+        "detalles": {
+            "folio": "PRE-MX0O8CQP",
+            "dispositivo": "escritorio"
+        }
+    },
+    {
+        "id": "dbe9bb1513a88ca9",
+        "fecha": "2026-11-28T17:16:15+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "ca70c8b517ba",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MX0O8CQP",
+            "dispositivo": "celular"
+        }
+    },
+    {
+        "id": "4fec14c501c081c8",
+        "fecha": "2026-11-28T17:16:30+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "ca70c8b517ba",
+        "accion": "descargar_comprobante_qr",
+        "detalles": {
+            "folio": "PRE-MX0O8CQP",
+            "dispositivo": "celular"
+        }
+    },
+    {
+        "id": "490c81bff4f8df20",
+        "fecha": "2026-11-28T17:17:00+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "f180b4e9829b",
+        "accion": "seleccionar_tramite",
+        "detalles": {
+            "tramite_id": "registro-nacimiento-demo",
+            "categoria": "Identidad"
+        }
+    },
+    {
+        "id": "3c13ddc21c2e2fc0",
+        "fecha": "2026-11-29T02:22:42+00:00",
+        "tipo": "ciudadano",
+        "actor": "ciudadano",
+        "sesion": "bf3be9c350cd",
+        "accion": "escanear_qr",
+        "detalles": {
+            "folio": "PRE-MWZS82XU",
+            "dispositivo": "escritorio"
+        }
+    }
+]

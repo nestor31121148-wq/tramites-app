@@ -1,0 +1,220 @@
+{
+  "aviso": "DATOS FICTICIOS PARA SIMULACIÓN. No son personas ni documentos reales.",
+  "generada": "2026-11-27T11:25:17",
+  "tramites_demo_registrados": "(ya existían)",
+  "ciudadanos_ficticios": {
+    "V-12345678": "Ana Pérez (FICTICIA)",
+    "V-87654321": "Carlos Mendoza (FICTICIO)",
+    "V-11223344": "María Rojas (FICTICIA)",
+    "V-55667788": "José González (FICTICIO)",
+    "V-99887766": "Lucía Fernández (FICTICIA)",
+    "V-44556677": "Andrés López (FICTICIO)"
+  },
+  "casos": [
+    {
+      "folio": "SIM-20261127-001",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-12345678",
+      "ciudadano": "Ana Pérez (FICTICIA)",
+      "tramite": {
+        "id": "pasaporte-ordinario",
+        "titulo": "Emisión o Renovación de Pasaporte",
+        "version": "v1.0"
+      },
+      "respuestas": {
+        "modalidad": "renovacion",
+        "edad": "mayor",
+        "apoderado": "no"
+      },
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad vigente",
+          "origen": "Estado",
+          "estado": "Validado por interoperabilidad (simulado)"
+        },
+        {
+          "nombre": "Pasaporte anterior (físico o reporte)",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        }
+      ],
+      "validados_estado": 1,
+      "aportados_ciudadano": 1,
+      "pendientes": [],
+      "archivo_soporte": "soporte_pasaporte_demo.pdf",
+      "qr_payload": "Folio: SIM-20261127-001 | Trámite: Emisión o Renovación de Pasaporte (v1.0) | ID Ciudadano: V-12345678 | Requisitos listos/validados: 2 de 2 | Pendientes por aportar: Ninguno | Soporte adjunto: soporte_pasaporte_demo.pdf"
+    },
+    {
+      "folio": "SIM-20261127-002",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-87654321",
+      "ciudadano": "Carlos Mendoza (FICTICIO)",
+      "tramite": {
+        "id": "constancia-residencia",
+        "titulo": "Constancia de Residencia y Vivienda",
+        "version": "v1.0"
+      },
+      "respuestas": {
+        "tenencia": "arrendatario"
+      },
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad",
+          "origen": "Estado",
+          "estado": "Validado por interoperabilidad (simulado)"
+        },
+        {
+          "nombre": "Soporte de dirección / residencia",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        },
+        {
+          "nombre": "Contrato de arrendamiento vigente",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        }
+      ],
+      "validados_estado": 1,
+      "aportados_ciudadano": 2,
+      "pendientes": [],
+      "archivo_soporte": "contrato_arrendamiento_demo.pdf",
+      "qr_payload": "Folio: SIM-20261127-002 | Trámite: Constancia de Residencia y Vivienda (v1.0) | ID Ciudadano: V-87654321 | Requisitos listos/validados: 3 de 3 | Pendientes por aportar: Ninguno | Soporte adjunto: contrato_arrendamiento_demo.pdf"
+    },
+    {
+      "folio": "SIM-20261127-003",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-11223344",
+      "ciudadano": "María Rojas (FICTICIA)",
+      "tramite": {
+        "id": "cedula-identidad-demo",
+        "titulo": "Emisión de Cédula de Identidad (DEMO)",
+        "version": "v1.0"
+      },
+      "respuestas": {
+        "tipo": "primera"
+      },
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad anterior (ficticio)",
+          "origen": "Estado",
+          "estado": "Validado por interoperabilidad (simulado)"
+        },
+        {
+          "nombre": "Acta de nacimiento certificada (ficticia)",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        }
+      ],
+      "validados_estado": 1,
+      "aportados_ciudadano": 1,
+      "pendientes": [],
+      "archivo_soporte": "partida_nacimiento_demo.pdf",
+      "qr_payload": "Folio: SIM-20261127-003 | Trámite: Emisión de Cédula de Identidad (DEMO) (v1.0) | ID Ciudadano: V-11223344 | Requisitos listos/validados: 2 de 2 | Pendientes por aportar: Ninguno | Soporte adjunto: partida_nacimiento_demo.pdf"
+    },
+    {
+      "folio": "SIM-20261127-004",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-55667788",
+      "ciudadano": "José González (FICTICIO)",
+      "tramite": {
+        "id": "permiso-circulacion-demo",
+        "titulo": "Permiso de Circulación (DEMO)",
+        "version": "v1.0"
+      },
+      "respuestas": {
+        "vehiculo": "tercero"
+      },
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad (ficticio)",
+          "origen": "Estado",
+          "estado": "Validado por interoperabilidad (simulado)"
+        },
+        {
+          "nombre": "Constancia de residencia (ficticia)",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        },
+        {
+          "nombre": "Autorización del propietario (ficticia)",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        }
+      ],
+      "validados_estado": 1,
+      "aportados_ciudadano": 2,
+      "pendientes": [],
+      "archivo_soporte": "autorizacion_vehiculo_demo.pdf",
+      "qr_payload": "Folio: SIM-20261127-004 | Trámite: Permiso de Circulación (DEMO) (v1.0) | ID Ciudadano: V-55667788 | Requisitos listos/validados: 3 de 3 | Pendientes por aportar: Ninguno | Soporte adjunto: autorizacion_vehiculo_demo.pdf"
+    },
+    {
+      "folio": "SIM-20261127-005",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-99887766",
+      "ciudadano": "Lucía Fernández (FICTICIA)",
+      "tramite": {
+        "id": "constancia-residencia",
+        "titulo": "Constancia de Residencia y Vivienda",
+        "version": "v1.0"
+      },
+      "respuestas": {
+        "tenencia": "familiar"
+      },
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad",
+          "origen": "Ciudadano",
+          "estado": "Aportado con PDF ficticio"
+        },
+        {
+          "nombre": "Soporte de dirección / residencia",
+          "origen": "Estado",
+          "estado": "Validado por interoperabilidad (simulado)"
+        }
+      ],
+      "validados_estado": 1,
+      "aportados_ciudadano": 1,
+      "pendientes": [],
+      "archivo_soporte": "soporte_residencia_demo.pdf",
+      "qr_payload": "Folio: SIM-20261127-005 | Trámite: Constancia de Residencia y Vivienda (v1.0) | ID Ciudadano: V-99887766 | Requisitos listos/validados: 2 de 2 | Pendientes por aportar: Ninguno | Soporte adjunto: soporte_residencia_demo.pdf"
+    },
+    {
+      "folio": "SIM-20261127-006",
+      "timestamp": "2026-11-27T11:25:17",
+      "doc_id": "V-44556677",
+      "ciudadano": "Andrés López (FICTICIO)",
+      "tramite": {
+        "id": "registro-nacimiento-demo",
+        "titulo": "Registro de Nacimiento (DEMO)",
+        "version": "v1.0"
+      },
+      "respuestas": {},
+      "requisitos_aplicables": [
+        {
+          "nombre": "Documento de identidad del solicitante (ficticio)",
+          "origen": "Ciudadano",
+          "estado": "Pendiente"
+        },
+        {
+          "nombre": "Certificado médico de nacimiento (ficticio)",
+          "origen": "Ciudadano",
+          "estado": "Pendiente"
+        }
+      ],
+      "validados_estado": 0,
+      "aportados_ciudadano": 0,
+      "pendientes": [
+        "Documento de identidad del solicitante (ficticio)",
+        "Certificado médico de nacimiento (ficticio)"
+      ],
+      "archivo_soporte": null,
+      "qr_payload": "Folio: SIM-20261127-006 | Trámite: Registro de Nacimiento (DEMO) (v1.0) | ID Ciudadano: V-44556677 | Requisitos listos/validados: 0 de 2 | Pendientes por aportar: Documento de identidad del solicitante (ficticio), Certificado médico de nacimiento (ficticio) | Soporte adjunto: No adjuntado"
+    }
+  ],
+  "resumen": {
+    "casos_simulados": 6,
+    "requisitos_validados_estado": 5,
+    "requisitos_aportados_ciudadano": 7,
+    "requisitos_pendientes": 2
+  }
+}
